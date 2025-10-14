@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pytest
+psutil
+pydantic
+pytest>=7.0
+streamlit

@@ -1,0 +1,6 @@
+{
+    "app_name": "PyDevOps Suite",
+    "version": "1.0",
+    "log_level": "INFO",
+    "monitor_interval": 5
+}
